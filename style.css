@@ -243,3 +243,59 @@ footer a {
     }
 }
 
+/* Dark Mode Styling */
+
+body.dark-mode {
+    background-color: #171426;
+    color: #f5f0ff;
+}
+
+body.dark-mode section {
+    background-color: #252039;
+    color: #f5f0ff;
+}
+
+body.dark-mode section h2 {
+    color: #c9b8ff;
+    border-bottom-color: #51436f;
+}
+
+body.dark-mode nav {
+    background-color: #252039;
+}
+
+body.dark-mode nav a {
+    color: #e0d5ff;
+}
+
+body.dark-mode section a {
+    color: #c9b8ff;
+}
+
+body.dark-mode .project-card {
+    background-color: #332a4a;
+    border-color: #51436f;
+}
+
+body.dark-mode input,
+body.dark-mode textarea {
+    background-color: #332a4a;
+    color: white;
+    border-color: #66558a;
+}
+
+/* Back to Top Button */
+#backToTop {
+    display: none;
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 1000;
+    width: 45px;
+    height: 45px;
+    padding: 0;
+    border-radius: 50%;
+    font-size: 24px;
+    cursor: pointer;
+}
+

@@ -23,6 +23,7 @@
 
         <!-- Navigation -->
         <nav>
+             <button id="themeToggle">🌙 Dark Mode</button>
             <ul>
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
@@ -121,36 +122,38 @@
 </section>
 
 
-        <!-- Contact Section -->
-        <section id="contact">
-            <h2>Contact Me</h2>
+       <!-- Contact Section -->
+<section id="contact">
+    <h2>Contact Me</h2>
 
-            <form action="#" method="post">
+    <form id="contactForm" novalidate>
 
-                <label for="name">Your Name:</label>
-                <input type="text" id="name" name="name"
-                       placeholder="Enter your name" required>
+        <label for="name">Your Name:</label>
+        <input type="text" id="name" name="name"
+               placeholder="Enter your name" required>
 
-                <br><br>
+        <br><br>
 
-                <label for="email">Your Email:</label>
-                <input type="email" id="email" name="email"
-                       placeholder="Enter your email" required>
+        <label for="email">Your Email:</label>
+        <input type="email" id="email" name="email"
+               placeholder="Enter your email" required>
 
-                <br><br>
+        <br><br>
 
-                <label for="message">Your Message:</label>
-                <textarea id="message" name="message"
-                          rows="5" cols="30"
-                          placeholder="Write your message"
-                          required></textarea>
+        <label for="message">Your Message:</label>
+        <textarea id="message" name="message"
+                  rows="5" cols="30"
+                  placeholder="Write your message"
+                  required></textarea>
 
-                <br><br>
+        <br><br>
 
-                <button type="submit">Send Message</button>
+        <button type="submit">Send Message</button>
 
-            </form>
-        </section>
+        <p id="formMessage"></p>
+
+    </form>
+</section>
 
     </main>
 
@@ -170,6 +173,13 @@
                target="_blank">My LinkedIn</a>
         </p>
     </footer>
+    
+    <!-- Back to Top Button -->
+<button id="backToTop" title="Back to Top">
+    ↑
+</button>
+
+    <script src="script.js"></script>
 
 </body>
 </html>
